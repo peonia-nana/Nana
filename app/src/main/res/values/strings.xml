@@ -378,7 +378,7 @@
     <string name="pri_excluir">Excluir minha conta</string>
     <string name="pri_excluir_desc">Apaga seus dados do Nanã</string>
     <string name="pri_rodape">Seu diário é privado: só você vê.</string>
-    <string name="pri_precisa_conta">Isso depende de uma conta com login, que ainda não existe no app.</string>
+    <string name="pri_precisa_conta">Isso ainda não está disponível nesta versão do app.</string>
     <string name="pri_exportando">Preparando sua cópia…</string>
     <string name="pri_exportar_titulo">Meus dados do Nanã</string>
     <string name="pri_exportar_erro">Não foi possível gerar a cópia.</string>
@@ -429,9 +429,9 @@ Se quiser guardar uma cópia antes, use "Baixar meus dados".</string>
     <string name="aju_sem_resultado">Nada encontrado para essa busca.</string>
     <string name="aju_faq">Perguntas frequentes</string>
     <string name="aju_q1">Meu diário é privado?</string>
-    <string name="aju_r1">É. Os registros do diário ficam guardados apenas neste aparelho, na área privada do aplicativo. Não são enviados para servidor nenhum e ninguém mais tem acesso a eles. Se você apagar o app, eles somem junto.</string>
+    <string name="aju_r1">É. O diário fica guardado na sua conta, em servidores do Google no Brasil, e as regras de segurança só deixam você ler o que escreveu. Ninguém da comunidade vê seu diário. Você pode baixar uma cópia ou apagar tudo em Perfil › Privacidade e segurança.</string>
     <string name="aju_q2">Como funciona o Apoio?</string>
-    <string name="aju_r2">O Apoio reúne conversas entre mulheres que estão passando por momentos parecidos. As conversas ainda estão sendo construídas e serão liberadas numa próxima etapa do aplicativo.</string>
+    <string name="aju_r2">O Apoio reúne conversas entre mulheres que estão passando por momentos parecidos. Toque em Entrar num grupo de Descubra chats para participar. Só quem está no grupo vê as mensagens, e você pode sair quando quiser pelo menu ⋮ da conversa.</string>
     <string name="aju_q3">De onde vêm os direitos?</string>
     <string name="aju_r3">Os conteúdos da área de Direitos vêm da legislação brasileira, com a lei indicada em cada card, como a Lei nº 11.108/2005, do acompanhante, e a Lei nº 11.634/2007, do vínculo com a maternidade. O Nanã não substitui orientação jurídica nem acompanhamento de profissionais de saúde.</string>
     <string name="aju_q4">Como alterar meus dados?</string>
